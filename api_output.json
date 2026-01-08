@@ -1,0 +1,42 @@
+{
+    "1": {
+        "question": "Are there children who are active and linked to more than two guardians?",
+        "answer": "5 children have more than 2 guardians"
+    },
+    "2": {
+        "question": "How many children who are active taking extra items?",
+        "answer": "0 children taking extra items"
+    },
+    "3": {
+        "question": "Are children who is active marked present on days they don\u2019t have a booking?",
+        "answer": "No unbooked presence recorded"
+    },
+    "4": {
+        "question": "how many child who is active have duplicate bookings on the same day?",
+        "answer": "0 duplicate bookings found"
+    },
+    "5": {
+        "question": "how many children who are active and were still inside the nursery even after the branch has closed.",
+        "answer": "0 children after closing time"
+    },
+    "6": {
+        "question": "How many children receive government funding and status is active?",
+        "answer": "15 children receive govt funding"
+    },
+    "7": {
+        "question": "How many  children who are active and eligible for funding?",
+        "answer": "20 children funding eligible"
+    },
+    "8": {
+        "question": "Which children who is active received funding per week?",
+        "answer": "3 children funded weekly"
+    },
+    "9": {
+        "question": "Are children who is active receiving funding who don\u2019t qualify?",
+        "answer": "0 unqualified funded children"
+    },
+    "10": {
+        "question": "Are children who is active with funding correctly booked?",
+        "answer": "100% correctly booked"
+    }
+}

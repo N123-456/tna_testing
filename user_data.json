@@ -1,0 +1,14 @@
+{
+  "answers": [
+    { "id": 1, "answer": "5 children have more than 2 guardians" },
+    { "id": 2, "answer": "0 children taking extra items" },
+    { "id": 3, "answer": "No unbooked presence recorded" },
+    { "id": 4, "answer": "0 duplicate bookings found" },
+    { "id": 5, "answer": "0 children after closing time" },
+    { "id": 6, "answer": "15 children receive govt funding" },
+    { "id": 7, "answer": "20 children funding eligible" },
+    { "id": 8, "answer": "3 children funded weekly" },
+    { "id": 9, "answer": "0 unqualified funded children" },
+    { "id": 10, "answer": "100% correctly booked" }
+  ]
+}
