@@ -35,7 +35,7 @@ def connect_to_mysql(query_id=3):
             cursor.execute(queries[query_id])
             records = cursor.fetchall()  # ✅ fetch results
 
-    except Error as e:
+    except Error as e: 
         print(f"❌ Database error: {e}")
 
     finally:

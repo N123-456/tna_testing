@@ -6,38 +6,6 @@
   {
     "id": 2,
     "question": "How many children who are active taking extra items?"
-  },
-  {
-    "id": 3,
-    "question": "Are children who is active marked present on days they don’t have a booking?"
-  },
-   {
-    "id": 4,
-    "question": "how many child who is active have duplicate bookings on the same day?"
-  },
-   {
-    "id": 5,
-    "question": "how many children who are active and were still inside the nursery even after the branch has closed."
-  },
-   {
-    "id": 6,
-    "question": "How many children receive government funding and status is active?"
-  },
-   {
-    "id": 7,
-    "question": "How many  children who are active and eligible for funding?"
-  },
-   {
-    "id": 8,
-    "question": "Which children who is active received funding per week?"
-  },
-   {
-    "id": 9,
-    "question": "Are children who is active receiving funding who don’t qualify?"
-  },
-   {
-    "id": 10,
-    "question": "Are children who is active with funding correctly booked?"
   }
 ]
  
